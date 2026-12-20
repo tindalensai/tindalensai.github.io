@@ -1,0 +1,6 @@
+# TindaLens AI: the sign-in page, privacy and terms may appear in search results.
+# Store data is behind sign-in and is never visible to search engines.
+User-agent: *
+Allow: /
+
+Sitemap: https://tindalensai.github.io/sitemap.xml
